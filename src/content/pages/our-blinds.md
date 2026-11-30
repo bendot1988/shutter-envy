@@ -15,7 +15,7 @@ cta:
 
 Shutter Envy supplies and fits made-to-measure blinds for homes across Leicester, Loughborough, Melton Mowbray and surrounding Leicestershire areas. From roller and Venetian blinds to vertical and motorised options, our team helps you choose practical, stylish window coverings for every room.
 
-- [Roller Blinds](/how-much-do-made-to-measure-blinds-cost-uk-2026/) — from about £100–£180 fitted
+- [Roller Blinds](/roller-blinds-uk-buyers-guide/) — from about £100–£180 fitted
 - [Venetian Blinds](/venetian-blinds-uk-buyers-guide/) — from about £130–£220 fitted
 - [Honeycomb Blinds](/honeycomb-blinds-uk-buyers-guide/) — from about £150–£300 fitted
 - [Duo Roller Blinds](/duo-roller-blinds-uk-buyers-guide/) — from about £180–£300 fitted
@@ -41,7 +41,7 @@ Choose blinds when you want a softer fabric look, a lower budget than shutters o
 
 ## Roller Blinds
 
-Our premium range of roller blinds helps to give your home a crisp and fresh finish. We have a wide range of beautiful fabric designs and colour pathways available. Add some sophistication to your roller by upgrading to one of our matching or contrasting fabric cassettes, which finish the blind beautifully. We have motorisation options available, from integral rechargeable, battery motors or hard-wired Somfy motors. All have the option to be voice activated and added to a home automation system.
+Our premium range of roller blinds helps to give your home a crisp and fresh finish. We have a wide range of beautiful fabric designs and colour pathways available. Add some sophistication to your roller by upgrading to one of our matching or contrasting fabric cassettes, which finish the blind beautifully. We have motorisation options available, from integral rechargeable, battery motors or hard-wired Somfy motors. All have the option to be voice activated and added to a home automation system. Read the [roller blinds buyers guide](/roller-blinds-uk-buyers-guide/).
 
 ## Venetian Blinds
 
