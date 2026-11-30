@@ -63,9 +63,7 @@ A kitchen window is the classic roller job. The blind sits inside the recess, dr
 
 Fabric does more of the work than the blind itself. A plain white dim-out fabric keeps a kitchen bright. A darker blackout fabric suits a bedroom. A wipe-clean finish near a hob saves you replacing a blind in two years.
 
-![Close-up of a grey roller blind cassette headbox fitted in a white window recess with the fabric hanging straight below](/images/blog/roller-blinds-cassette-close-up.jpg)
-
-Up close, the details are what separate a good fit from a cheap one: a flush end cap, a level cassette, and fabric that drops straight with a clean edge. That level of finish comes from measuring the recess properly, not from the fabric alone.
+Details separate a good fit from a cheap one: a flush end cap, a level cassette, and fabric that drops straight with a clean edge. That level of finish comes from measuring the recess properly, not from the fabric alone.
 
 ## Where Roller Blinds Earn Their Place
 
