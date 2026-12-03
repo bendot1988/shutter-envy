@@ -65,6 +65,8 @@ const { backgroundImage, eyebrow, heading, body, location, badges = [] } = Astro
     </div>
 
     <div class="home-hero__form">
+      {/* Christmas 2026. Remove this span and .home-hero__corners to drop the frame. */}
+      <span class="home-hero__corners" aria-hidden="true"></span>
       <div class="home-hero__form-head">
         <p class="home-hero__form-eyebrow">★ Free home survey</p>
         <h2>Get Your Free Quote in 60 Seconds</h2>
@@ -238,6 +240,7 @@ const { backgroundImage, eyebrow, heading, body, location, badges = [] } = Astro
 
   /* ─── Form ─────────────────────────────────────────────── */
   .home-hero__form {
+    position: relative;
     background: #fff;
     border-radius: var(--radius-lg);
     padding: 1.125rem 1.125rem 1rem;
@@ -256,7 +259,7 @@ const { backgroundImage, eyebrow, heading, body, location, badges = [] } = Astro
     .home-hero__form { animation: none; }
   }
 
-  .home-hero__form-head { text-align: center; margin-bottom: 0.875rem; }
+  .home-hero__form-head { text-align: center; margin-bottom: 0.875rem; position: relative; z-index: 3; }
   .home-hero__form-eyebrow {
     display: inline-block;
     background: rgba(199,154,8,0.12);
@@ -284,6 +287,8 @@ const { backgroundImage, eyebrow, heading, body, location, badges = [] } = Astro
     margin: 0;
   }
   .home-hero__form :global(.clearline-embed) {
+    position: relative;
+    z-index: 3;
     background: transparent;
     padding: 0;
     border-radius: 0;
@@ -292,5 +297,26 @@ const { backgroundImage, eyebrow, heading, body, location, badges = [] } = Astro
   .home-hero__form :global(.clearline-embed iframe) {
     min-height: 480px;
     width: 100%;
+  }
+
+  /* Christmas 2026. Top-left corner of the quote card only, inside the card.
+     Remove the span and this block to drop it. */
+  .home-hero__form { overflow: hidden; }
+  .home-hero__corners {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 168px;
+    height: 150px;
+    pointer-events: none;
+    z-index: 2;
+    background: url("/christmas/form-corners.png") left top / 336px 336px no-repeat;
+  }
+  @media (max-width: 767px) {
+    .home-hero__corners {
+      width: 112px;
+      height: 100px;
+      background-size: 224px 224px;
+    }
   }
 </style>

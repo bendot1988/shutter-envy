@@ -8,13 +8,14 @@ const isCurrent = (href: string) =>
 <header class="site-header">
   <div class="site-header__bar">
     <div class="site-header__left">
+    {/* Christmas 2026 logo. Restore this img to
+        /wp-content/uploads/2024/08/shutter-envy-horizontal-300x73.png
+        with the 300w and 650w srcset. */}
     <a href="/" class="brand" aria-label="Shutter Envy — home">
       <img
-        src="/wp-content/uploads/2024/08/shutter-envy-horizontal-300x73.png"
-        srcset="/wp-content/uploads/2024/08/shutter-envy-horizontal-300x73.png 300w, /wp-content/uploads/2024/08/shutter-envy-horizontal-650x159.png 650w"
-        sizes="(max-width: 768px) 160px, 200px"
-        width="200"
-        height="49"
+        src="/christmas/logo.png"
+        width="300"
+        height="87"
         alt="Shutter Envy"
         decoding="async"
       />
@@ -165,11 +166,9 @@ const isCurrent = (href: string) =>
   <div class="mobile-nav__head">
     <a href="/" class="mobile-nav__brand" aria-label="Shutter Envy — home">
       <img
-        src="/wp-content/uploads/2024/08/shutter-envy-horizontal-300x73.png"
-        srcset="/wp-content/uploads/2024/08/shutter-envy-horizontal-300x73.png 300w, /wp-content/uploads/2024/08/shutter-envy-horizontal-650x159.png 650w"
-        sizes="160px"
-        width="200"
-        height="49"
+        src="/christmas/logo.png"
+        width="300"
+        height="87"
         alt="Shutter Envy"
         decoding="async"
       />
@@ -429,13 +428,13 @@ const isCurrent = (href: string) =>
     flex-shrink: 0;
   }
   .site-header .brand img {
-    height: 44px;
+    height: 54px;
     width: auto;
     display: block;
     transition: opacity 200ms;
   }
   @media (max-width: 767px) {
-    .site-header .brand img { height: 38px; }
+    .site-header .brand img { height: 46px; }
   }
   .site-header .brand:hover img { opacity: 0.8; }
 
@@ -965,7 +964,7 @@ const isCurrent = (href: string) =>
     text-decoration: none;
   }
   .mobile-nav__brand img {
-    height: 38px;
+    height: 46px;
     width: auto;
     display: block;
   }
