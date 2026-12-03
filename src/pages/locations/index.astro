@@ -7,6 +7,68 @@ import { breadcrumbList } from '../../lib/schema';
 const locations = await getCollection('locations');
 locations.sort((a, b) => a.data.area.localeCompare(b.data.area));
 
+// Coverage groups (HC4). Any location not listed here still appears under "More areas".
+const groupDefs = [
+  {
+    id: 'leicester',
+    title: 'Leicester and the city fringe',
+    blurb:
+      'Free home surveys across LE1 to LE7 and the villages on the edge of the city. Bays, street-facing windows and terraces are the most common jobs, and café-style, tier-on-tier and full-height shutters all suit.',
+    slugs: ['shutters-in-leicester', 'shutters-birstall', 'shutters-groby'],
+  },
+  {
+    id: 'charnwood',
+    title: 'Loughborough, Charnwood and the Soar Valley',
+    blurb:
+      'The market towns and villages north of Leicester along the Soar. We measure on site and make each shutter to the exact window, so older openings and newer estates are treated the same way.',
+    slugs: [
+      'shutters-in-loughborough',
+      'shutters-in-charnwood',
+      'shutters-in-quorn',
+      'shutters-in-rothley',
+      'shutters-in-syston',
+      'shutters-in-barrow-upon-soar',
+      'shutters-sileby',
+    ],
+  },
+  {
+    id: 'east-south',
+    title: 'Melton Mowbray and Market Harborough',
+    blurb:
+      'Melton Mowbray is our base, and Market Harborough (LE16) is a regular for bay window shutters on Victorian and Edwardian terraces near the town centre.',
+    slugs: ['shutters-melton-mowbray', 'shutters-market-harborough'],
+  },
+  {
+    id: 'derby',
+    title: 'Derby and Derbyshire',
+    blurb:
+      'Derby city (DE1 to DE3) has its own page. The Derbyshire page covers villages and market towns within a practical drive of Melton Mowbray for a same-day survey and fitting.',
+    slugs: ['shutters-derby', 'shutters-derbyshire'],
+  },
+];
+
+const byId = new Map(locations.map((l) => [l.id, l]));
+const used = new Set<string>();
+const groups = groupDefs
+  .map((g) => ({
+    ...g,
+    items: g.slugs
+      .map((s) => byId.get(s))
+      .filter((l): l is NonNullable<typeof l> => Boolean(l)),
+  }))
+  .filter((g) => g.items.length > 0);
+groups.forEach((g) => g.items.forEach((l) => used.add(l.id)));
+const leftover = locations.filter((l) => !used.has(l.id));
+if (leftover.length > 0) {
+  groups.push({
+    id: 'more',
+    title: 'More areas',
+    blurb: 'Other places we regularly fit shutters, blinds and awnings.',
+    slugs: [],
+    items: leftover,
+  });
+}
+
 const jsonLd = [
   breadcrumbList([
     { name: 'Home', url: '/' },
@@ -25,26 +87,40 @@ const jsonLd = [
     <p>We're based in Melton Mowbray and fit across Leicester, Loughborough, Charnwood, Market Harborough and every village in between. Find your area below.</p>
   </section>
 
-  <section class="loc-grid container">
-    <ul data-reveal-children>
-      {locations.map((loc) => (
-        <li>
-          <a href={`/locations/${loc.id}/`} class="loc-card">
-            <span class="loc-card__pin" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
-              </svg>
-            </span>
-            <span class="loc-card__name">{loc.data.area}</span>
-            <span class="loc-card__arrow" aria-hidden="true">
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-                <path d="M3 7h8m0 0L7 3m4 4l-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </span>
-          </a>
-        </li>
-      ))}
-    </ul>
+  {groups.map((group) => (
+    <section class="loc-grid container" aria-labelledby={`loc-group-${group.id}`}>
+      <h2 id={`loc-group-${group.id}`} class="loc-group__title">{group.title}</h2>
+      <p class="loc-group__blurb">{group.blurb}</p>
+      <ul data-reveal-children>
+        {group.items.map((loc) => (
+          <li>
+            <a href={`/locations/${loc.id}/`} class="loc-card">
+              <span class="loc-card__pin" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+                </svg>
+              </span>
+              <span class="loc-card__name">{loc.data.area}</span>
+              <span class="loc-card__arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                  <path d="M3 7h8m0 0L7 3m4 4l-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <section class="loc-visit container">
+    <h2 class="loc-group__title">What happens at a free home survey</h2>
+    <p class="loc-group__blurb">
+      Mark visits with samples, measures every window and gives you a no-obligation quote on the day. Each shutter is made to the exact opening, so the price is fixed once it has been measured. For planning figures before you book, see our
+      <a href="/how-much-do-plantation-shutters-cost-a-complete-uk-price-guide/">plantation shutters cost guide</a>
+      and our
+      <a href="/how-much-do-made-to-measure-blinds-cost-uk-2026/">made-to-measure blinds cost guide</a>.
+    </p>
   </section>
 
   <section class="loc-aside container" data-reveal>
@@ -105,7 +181,25 @@ const jsonLd = [
   }
 
   .loc-grid {
-    padding: 0 1.25rem 3rem;
+    padding: 0 1.25rem 2.5rem;
+  }
+  .loc-group__title {
+    font-family: var(--font-display);
+    font-size: var(--text-h2-30-500);
+    font-weight: 500;
+    letter-spacing: -0.027em;
+    margin: 0 0 0.5rem;
+  }
+  .loc-group__blurb {
+    color: var(--color-ink-soft);
+    font-size: var(--text-body-16-400);
+    line-height: 1.65;
+    margin: 0 0 1.25rem;
+    max-width: 44rem;
+  }
+  .loc-group__blurb a { text-decoration: underline; text-underline-offset: 2px; }
+  .loc-visit {
+    padding: 0.5rem 1.25rem 2rem;
   }
   .loc-grid ul {
     list-style: none;
