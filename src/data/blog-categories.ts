@@ -57,6 +57,7 @@ export const BLOG_CATEGORY_BY_SLUG: Record<string, BlogCategoryId> = {
   'diy-vs-professional-shutter-installation-whats-right-for-you': 'guides',
   'dont-get-shutter-struck-your-essential-guide-to-buying-shutters': 'guides',
   'from-mdf-to-hardwood-choosing-the-right-shutter-material': 'guides',
+  'which-shutter-range-uk-buyers-guide': 'guides',
   'how-much-do-plantation-shutters-cost-a-complete-uk-price-guide': 'guides',
   'shutter-blinds-explained-uk-guide': 'guides',
   'are-mdf-shutters-any-good-honest-uk-verdict': 'guides',
