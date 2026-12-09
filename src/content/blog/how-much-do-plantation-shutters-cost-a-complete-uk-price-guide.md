@@ -3,7 +3,7 @@ title: "Plantation Shutters Cost UK 2026: Real Prices Per Window"
 description: "What plantation shutters really cost in the UK — £120–£800 per window by material, style and size. Honest 2026 ranges, what drives the price, no inflated quotes."
 h1: "How Much Do Plantation Shutters Cost? A Complete UK Price Guide"
 pubDate: 2026-04-10
-updatedDate: 2026-06-02
+updatedDate: 2026-12-09
 heroImage: "/wp-content/uploads/2026/04/05-Shutter-Envy-shutters-in-Loughbray-and-Leicester--1024x571.jpeg"
 excerpt: "Plantation shutters are one of the most popular window dressings in the UK right now — and once you see them fitted, it’s easy to understand why. They look effortlessly stylish, they’re durable, and they add real value to a home. But one question almost always comes first:..."
 author: "Shutter Envy"
@@ -103,6 +103,12 @@ Some customers ask about supply-only shutters, where you take delivery of the pa
 This is the question most homeowners ask at some point in the process — and the answer is almost always yes. Plantation shutters are not a short-term purchase. Unlike fabric blinds or curtains that fade, sag and wear out within a few years, well-made shutters are built to last decades. They’re also far easier to clean, they provide excellent light control, and they add a premium feel to any room.
 
 From a practical standpoint, plantation shutters can also help reduce noise from outside — particularly useful if you live near a busy road — and they offer better insulation than most window dressings, which can make a small but meaningful difference to your energy bills over time. Estate agents consistently report that plantation shutters are viewed positively by buyers, adding perceived value at the point of sale.
+
+## Who These Prices Come From
+
+The ranges in this guide are fitted prices based on the shutters we supply and fit ourselves across Leicestershire. Shutter Envy is a family-run business based in Melton Mowbray, and Mark Sanders surveys and quotes personally. Our latest Google rating is [5.0 from 53 Google reviews](/reviews/) (checked 9 December 2026), and you can read what customers say on our [reviews page](/reviews/).
+
+If you are comparing companies as well as prices, our guide on [how to choose a shutter specialist in Leicester](/how-to-choose-a-shutter-specialist-in-leicester-what-to-look-for/) lists what to check. For a straight comparison with blinds, see [shutters vs blinds](/shutters-vs-blinds-honest-uk-comparison-2026/), and for the styles and materials we fit see our [shutters range](/our-shutters/).
 
 ## How to Get an Accurate Plantation Shutters Quote
 

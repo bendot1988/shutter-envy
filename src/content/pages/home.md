@@ -112,7 +112,7 @@ trustStrip:
   - { icon: "check", label: "Family-run, fully guaranteed" }
 reviewsRow:
   rating: "5.0"
-  totalReviews: "25"
+  totalReviews: "53"
   source: "Google"
   link: "https://www.google.com/maps/place/Shutter+Envy+Ltd/@52.7208272,-1.1413311,15z"
   reviews:

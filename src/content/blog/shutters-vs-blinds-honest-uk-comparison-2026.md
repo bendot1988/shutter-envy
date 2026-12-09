@@ -3,7 +3,7 @@ title: "Shutters vs Blinds: Honest UK Comparison for 2026"
 description: "Shutters or blinds for your UK home? Honest 2026 comparison on cost, light control, privacy, cleaning and lifespan — with room-by-room advice for Leicester and Leicestershire."
 h1: "Shutters vs Blinds: Which Is Right for Your UK Home in 2026?"
 pubDate: 2026-07-06
-updatedDate: 2026-11-19
+updatedDate: 2026-12-09
 heroImage: "/images/blog/shutters-vs-blinds-featured.png"
 heroImageAlt: "Side-by-side comparison: dark horizontal blinds in a modern living room beside white plantation shutters in a brighter classic setting — shutters vs blinds at a glance."
 excerpt: "Shutters and blinds solve the same problems — light, privacy, insulation — but in very different ways. This honest 2026 guide compares upfront cost, lifespan, cleaning and room fit so you can choose once, not twice."
@@ -150,6 +150,10 @@ Whether you lean shutter or blind, these questions separate a proper quote from 
 5. **What is the fitted price per window, including VAT and fitting?**
 
 We answer all five on every [Shutter Envy](/contact/) visit across Leicestershire. If you are comparing quotes, ask both companies the same list.
+
+## Who Wrote This Guide
+
+Shutter Envy is a family-run business based in Melton Mowbray, fitting shutters and blinds across Leicestershire. Our latest Google rating is [5.0 from 53 Google reviews](/reviews/) (checked 9 December 2026). For fitted shutter prices by material, see our [plantation shutters cost guide](/how-much-do-plantation-shutters-cost-a-complete-uk-price-guide/), and for blinds see [how much made-to-measure blinds cost](/how-much-do-made-to-measure-blinds-cost-uk-2026/). Not sure who to ask? Here is [how to choose a shutter specialist in Leicester](/how-to-choose-a-shutter-specialist-in-leicester-what-to-look-for/).
 
 ## Ready to Compare in Your Room?
 
