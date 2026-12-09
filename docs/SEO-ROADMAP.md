@@ -3,7 +3,7 @@
 > **Internal only.** This file lives at `docs/SEO-ROADMAP.md` in the private repo. Never put it, or any audit, report or export, in `public/`: everything there is published on the live site. It was publicly readable at `/SEO-ROADMAP.md` until 15 October 2026; that URL now returns 410.
 
 - **Owner:** _TBD (Ben / Mark / Laura — set on first PR)_
-- **Last updated:** 2026-12-03 (blinds cost review day; HC4 `/locations/` index shipped; Leicester proposed to 16 Dec)
+- **Last updated:** 2026-12-09 (December AI visibility baseline hosted privately; follow-ups AI1–AI8; Appendix E)
 - **90-day window (Q2):** 2026-05-28 → 2026-08-26 — **closed via A12**
 - **Current window (Q3 / Days 90–180):** 2026-08-27 → 2026-11-25 — see §6.4 Phase 4
 - **Canonical site:** https://shutter-envy.co.uk/
@@ -293,8 +293,54 @@ Update `status` / `owner` / `done` / `note` on the same PR that closes the item.
 - [x] **HC4 — `/locations/` index coverage summary.** status: done · owner: Claude · done: 2026-12-03 · note: grouped cards with a blurb per area plus a free-survey block linking the cost guides (see backlog table).
 - [x] **HC3 — `/news/` and `/recent-work/` index depth.** status: done · owner: Claude · done: 2026-11-26 · note: **`/news/`** was never empty (~6,800 words of server-rendered cards), but the intro was one line with no entry points. Hero intro now names the area and article count, and a "Start Here" row (5 guide cards: complete UK shutter guide, shutter cost, blinds cost, shutters vs blinds, Leicester prices) is filtered against existing slugs so it can never link to a deleted post. **`/recent-work/`** was the genuinely thin page (~158 words, image-only tiles). `Gallery.astro` gained an opt-in `captions` prop: each tile now shows a visible title + detail (town, room, product, finish, taken from the existing alt text) and a "Read the write-up" link where the tile has an `href`; the body copy adds a "What these projects show" section linking to the matching guides and hubs (bays, shaped/arched, rooms, louvre sizes, track/bypass, awnings/blinds) plus a survey CTA. Only facts already in the captions were used. Titles, descriptions, H1s, canonicals and URLs unchanged; 1 H1 each. Built `<main>` text: `/news/` ~7,290 words, `/recent-work/` ~1,220 words. The Start Here row links to the Leicester page and blinds cost guide (both under Monitor): links only, no title/meta change.
 
+### AI visibility follow-ups (opened 2026-12-09)
+
+From the first Share of Model report (9 Dec 2026, 15 questions, three engines, 45 answers). Items follow the standing rules: nothing here rewrites a held title, meta or H1, and anything touching the Leicester page or the blinds cost guide stays inside their Monitors (proof, FAQs and internal links only).
+
+- [ ] **AI1 — Give "made-to-measure blinds in Leicester" a page that says what it is**
+  - status: planned — first find which page earns the 10 clicks on that search (GSC page filter), so a new page does not cannibalise it
+  - owner: Claude
+  - done date: —
+  - note: No engine named Shutter Envy and none cited the site (D & C Blinds, Barlow Blinds and Fraser James named on all three or two of three). Yet `made to measure blinds in leicester` had 10 clicks from 344 appearances at position 12.3, and `blinds leicester` 819 appearances with none. The engines do name Shutter Envy for motorised blinds and for Melton Mowbray, so the gap is the plain "blinds in Leicester" intent. Content: blind types actually sold on `/our-blinds/` (do not invent Roman, Perfect Fit or pleated), the published £100–£300 manual and £300–£600 motorised ranges linking to the blinds cost guide, areas fitted, reviews. Also check which services the Google Business Profile lists (off-repo). Do not touch the blinds cost guide title (closing proposed 3 Dec).
+- [ ] **AI2 — Derby: make the case for a Melton Mowbray firm that travels in**
+  - status: planned — **needs Mark** (how much Derby work he wants)
+  - owner: Claude
+  - done date: —
+  - note: ChatGPT named six Derby firms and not Shutter Envy; Google listed it eighth of nine under "regional mobile fitters", described as travelling in; Copilot third of seven. Derby has the most shutter-search appearances in the export (10 searches, 4,873 shown, 1 click). Add Derby postcodes covered, how the survey and fitting work from Melton Mowbray, recent Derby jobs and Derby reviews on `/locations/shutters-derby/` (C12). Hypothesis (unconfirmed): engines favour firms based in the place asked about, so be honest about travel rather than claim presence. No title change on the page.
+- [ ] **AI3 — Put the company's name and proof into the guides the engines already cite**
+  - status: planned — **needs Mark** (confirm the £ ranges; same ask as the 3 Dec cost-guide watch)
+  - owner: Claude
+  - done date: —
+  - note: Google and Copilot cited the plantation cost guide, shutters vs blinds comparison and how-to-choose page on five answers that did not name Shutter Envy. Copilot reused the cost guide's figures on nine price lines (MDF £120–£280, faux wood £150–£350, real wood £300–£600, aluminium £400–£800+). Add an "our fitted prices" line, who runs the business, reviews, areas and recent jobs, linking to `/reviews/`. The how-to-choose page had 3 appearances: check it is indexable and linked from the cost guide and `/our-shutters/` before editing. Do not retitle either guide; the cost guide is on the Watch list.
+- [ ] **AI4 — Line up review figures and listings (on-site + off-repo)**
+  - status: planned — on-site number can ship; Bing Places part needs Mark / Laura access
+  - owner: Claude
+  - done date: —
+  - note: Google and ChatGPT showed 5.0 from 53 reviews. The home page box says "25+" (`AwardsCTABox.astro`), the home schema says 34 (`src/pages/index.astro`, `aggregateRating`), and the `/reviews/` schema uses its own total. Copilot's aluminium card showed 4.7 from 33, possibly a Bing Places listing (our reading, not checked). Update the site figures only to the live Google count, checked on the day, and keep schema and visible text equal. Leaders show over 200 reviews (Fraser James 328, D & C Blinds 218, 5 Day Blinds 217, Barlow 117); among shutter specialists Hello Shutters 41, Shutter Inc 34–37, Swithland 21. Ask recent customers for Google reviews. Cannot promise it changes the answers.
+- [ ] **AI5 — Strengthen the Leicester page (under Monitor)**
+  - status: planned — Monitor proposed to 16 Dec (not recorded; MC sign-in blocked), so proof, FAQs and internal links only
+  - owner: Claude
+  - done date: —
+  - note: Weakest place question: fifth of five on ChatGPT, fourth of six on Google, second of five on Copilot. The Leicester page was shown 817 times at position 44.2 with 1 click, yet ChatGPT linked it on bay windows. Add Leicester suburbs and postcodes beyond LE1–LE7, recent Leicester jobs, reviews and a plain comparison of what Shutter Envy offers, then link from the bay, café-style and blinds pages. Rivals met most: Fraser James (21 of 45 answers), Barlow (19), Shuttercraft (13), Shutter Inc / Swithland / Apollo (8 each), Hello Shutters (7).
+- [ ] **AI6 — Find what slid in Search Console since 10 November**
+  - status: planned
+  - owner: Boby
+  - done date: —
+  - note: Weighted position held 10.4–11.6 every week from 8 Sep to 3 Nov, then 12.3, 13.8, 15.8 and 16.4 for the weeks from 10, 17, 24 Nov and 1 Dec; impressions per day 4,654 to 6,338; CTR 0.50% to 0.30%. Compare pages and queries week by week from a fresh export. Consistent with the cross-client pattern logged on 8 Dec (more impressions, lower positions on unchanged pages), but that is unproven. Do not thrash titles. The plantation cost guide (58 vs 142 clicks, position 13.45 vs 10.17) is the known part of it.
+- [ ] **AI7 — Keep name, address and wording consistent; say interior aluminium plantation shutters**
+  - status: planned
+  - owner: Claude
+  - done date: —
+  - note: Engines place the base at Melton Mowbray or Rotherby (LE14 2LL): keep name, address, phone and service wording identical on site, GBP and listings. On aluminium, ChatGPT put Shutter Envy third behind two roller-shutter firms in a mostly commercial list; Google and Copilot put it first. The aluminium hub already separates interior plantation from roller shutters; copy any missing sentence into the Portchester page and GBP description, not the titles.
+- [ ] **AI8 — Re-run the AI visibility study monthly**
+  - status: planned — next run January 2027
+  - owner: Boby
+  - done date: —
+  - note: Same 15 questions, three engines, same scoring; the new month goes under the same private slug with the same PIN, no code change. Baseline: 33 of 45 answers (ChatGPT 11/15, Google AI 11/15, Copilot 11/15), first in 17, site linked in 32 of the 33. Add AI-visibility columns to the weekly metrics only once there are two months to compare.
+
 ## 10. Changelog
 
+- **2026-12-09** — **AI visibility baseline report hosted; roadmap updated (no site change).** Report `shutter-envy-ai-visibility-dec-2026.html` (172,509 bytes, sha256 `29cd845b329f66f871c6cf3973aac02dc9373cec4e99ff69ffeea9d98c8f6e40`) hosted byte for byte on the Dotwall site behind its own PIN (dotwall-astro commit `df0cdc68`). Not on shutter-envy.co.uk; nothing in this repo's site changed. URL and PIN are held outside the repo. **Result (9 Dec, 45 answers):** named in **33 of 45** (ChatGPT 11/15, Google AI Mode 11/15, Copilot 11/15), first in 17, own site linked or cited in 32 of the 33. Strongest: Loughborough, made-to-measure shutters in Leicestershire, café-style shutters, French and bifold doors (first on all three engines). Gaps: made-to-measure blinds in Leicester (no engine), Derby (not named by ChatGPT, eighth of nine on Google), and the three buying questions where Google and Copilot cited the guides but did not name the company. Search Console in the report (8 Sep to 7 Dec, 91 days): 488,661 impressions, 2,136 clicks, CTR 0.44%, position 12.2 — a different window from the weekly 28-day reads. **Follow-ups logged as AI1–AI8** (new section above this changelog). Needs Mark: Derby appetite (AI2) and the £ ranges (AI3).
 - **2026-12-07** — **Q3-4f done:** `/which-shutter-range-uk-buyers-guide/` — buyers guide to Montana, Hollywood, Boston, Georgia and Seattle. `/our-shutters/` materials block links to it. No URL/title/H1 change on existing pages.
 - **2026-12-03** — **Blinds cost review day (due 3 Dec) + HC4 done.** **Act (no title change):** `/locations/` index regrouped into four coverage areas with a short blurb each, all 14 location cards kept, plus a free-survey block linking the plantation and blinds cost guides (HC4). GSC Web, last 28 vs previous 28 (`https___shutter-envy.co.uk_-Performance-on-Search-2026-12-03.xlsx`, not committed). UK clicks **598** vs 646; impressions **149,096** vs 129,760; position **13.7** vs 10.8 (impressions growing faster than ranking). **Blinds cost guide (Q3-3a):** **33** vs 29 clicks, 12,894 vs 11,545 impressions, position **7.14** vs 6.98, CTR 0.26% vs 0.25% (stretch target 0.7% not reached; title unchanged since 8 Oct). Proposed: close the Monitor as `no_change_justified` (position held, clicks flat to up, no evidence a title change would lift CTR at position 7; the blinds series is now complete). **Style hubs:** café **0** vs 0 clicks, 434 impressions, position **41.7** vs 32.2; faux wood **3** vs 0, position **29.6**; aluminium **2** vs 6, 1,013 impressions, position **28.2** vs 23.3; arched **1** vs 3, position **24.2** vs 19.0. Still none in the top 15, so no hub title rewrite (closing proposal from 26 Nov still stands). Café query `cafe style shutters` **1** vs 0 clicks at position **11.85**; the explainer post **3** vs 2 clicks, 6,096 impressions. **Leicester:** location page **0** vs 0 clicks, 259 impressions, position **47.0** vs 44.0; `shutters leicester` **2** vs 0 clicks at position **16.4**; `made to measure blinds in leicester` **4** vs 6 clicks. Leicester Monitor proposed to **16 Dec** (not recorded; MC sign-in blocked). **Watch (flagged since 26 Nov):** plantation cost guide **58** vs 142 clicks, 28,515 vs 36,838 impressions, position **13.45** vs 10.17 (page not edited since 2 Jun; footer still says last reviewed June 2026). `plantation shutters` **10** vs 3 clicks, 4,473 vs 7,634 impressions, position **16.4** vs 12.0. Cause unproven (page untouched, so likely SERP/rank movement; the older complete-guide post sits at position 30.6 with 10,789 impressions). Next step needs Mark: confirm the £ ranges are still right so we can mark it reviewed December. Bay window cost guide **95** vs 100 clicks (position 12.5 vs 9.9). New blinds guides: honeycomb **7** clicks, venetian **2**, duo **1**, vertical 130 impressions, roller 7 impressions (just indexed). **Leads** (ClearLine sheet, live export 3 Dec), 5 Nov to 2 Dec: **24** rows, all unique phones (23 Direct, 1 ChatGPT) vs **29** in the previous 28 days after removing 6 repeats and 1 test (previous: 6 Google, 2 ChatGPT, 1 Facebook, 1 Bing, 1 other search, rest Direct). Direct counted organic per standing assumption; note the sheet shows **0 Google-attributed** rows this period, so attribution may be dropping. Newest: 2 Dec Karen Middleton (NG31), 1 Dec Daniela Gravili (CV13, 2 windows), 1 Dec Clair (LE3, 6 windows).
 - **2026-11-30** — **Q3-4e done:** `/roller-blinds-uk-buyers-guide/` — roller blinds buyers guide; completes the core blinds series (Venetian, honeycomb, duo, vertical, roller). `/our-blinds/` roller card now links to it. No URL/title/H1 change on existing pages.
@@ -573,3 +619,26 @@ Finding titles and Fix lines come from the run. The **AI fix prompt** button tex
 
 **Hold:** no title rewrites on style hubs, Leicester location, or blinds cost guide before their Monitor dates. Mark's three-post merge shipped 2026-11-19 (separate from HC1–HC5).
 
+## Appendix E — AI visibility scorecard (December 2026 baseline)
+
+Source: Share of Model report, 9 Dec 2026, 15 questions (6 local, 6 services, 3 buying), 45 answers. Scoring: Linked, Recommended, Mentioned, Not yet; a cited source with no company name does not count.
+
+| Question | ChatGPT | Google AI | Copilot |
+|----------|---------|-----------|---------|
+| Leicester | Linked · 5th | Linked · 4th | Linked · 2nd |
+| Loughborough | Linked · 1st | Linked · 1st | Linked · 1st |
+| Derby | Not yet | Linked · 8th | Linked · 3rd |
+| Market Harborough | Linked · 3rd | Linked · 4th | Linked · 2nd |
+| Melton Mowbray | Linked · 1st | Linked · 2nd | Linked · 2nd |
+| Leicestershire | Linked · 1st | Linked · 1st | Linked · 1st |
+| Bay window shutters (Leicester) | Linked · 2nd | Linked · 3rd | Linked · 1st |
+| Café-style shutters | Linked · 1st | Linked · 1st | Linked · 1st |
+| French / bifold doors | Linked · 1st | Linked · 1st | Linked · 1st |
+| Made-to-measure blinds (Leicester) | Not yet | Not yet | Not yet |
+| Aluminium shutters | Linked · 3rd | Linked · 1st | Linked · 1st |
+| Motorised blinds | Linked · 1st | Linked · 3rd | Linked · 2nd |
+| Cost per window | Not yet | Not yet | Not yet |
+| Shutters or blinds: worth it? | Not yet | Not yet | Not yet |
+| Choosing a shutter company | Mentioned · 3rd | Not yet | Not yet |
+
+Totals: 33 of 45 named; ChatGPT 11/15 (linked 10), Google AI 11/15, Copilot 11/15. Five answers cited the site without naming the company (Google: price, worth-it, choosing; Copilot: price, worth-it); if a cited chip counted, Google would be 14/15 and Copilot 13/15.
