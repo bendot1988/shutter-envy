@@ -63,6 +63,22 @@ We only source the highest quality materials, ensuring a premium finish on every
 
 As a family-run business, we operate with honesty and transparency at every stage of the process.
 
+## Recent installations
+
+Two jobs from the last few months. Our latest Google rating is [5.0 from 53 reviews](/reviews/) (checked 9 December 2026). More finished work is on [Recent Work](/recent-work/).
+
+### Tracked shutters in a Loughborough kitchen
+
+Silk White tracked shutters with 63mm louvres across a tall glazed opening beside the kitchen units. Four panels, each with a mid-rail. [Read the Loughborough write-up](/tracked-shutter-installation-in-loughborough/).
+
+![Silk White tracked shutters with 63mm louvres and mid-rails across a tall glazed opening in a Loughborough kitchen](/wp-content/uploads/2026/12/loughborough-tracked-shutters-kitchen.jpg)
+
+### Hardwood shutters in Houghton on the Hill
+
+Pure White hardwood shutters with 76mm louvres and silent tilt on two bedroom windows at the front of the house. The curtains stay in place over the reveal. [Read the Houghton write-up](/hardwood-shutter-installation-in-houghton-on-the-hill/).
+
+![Pure White hardwood shutters with 76mm louvres on two bedroom windows in Houghton on the Hill](/wp-content/uploads/2026/10/houghton-bedroom-shutters-after.jpg)
+
 ## Why Choose Us
 
 Choosing Shutter Envy means choosing a company that puts you first.
