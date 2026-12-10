@@ -95,6 +95,14 @@ export const BLOG_CATEGORY_BY_SLUG: Record<string, BlogCategoryId> = {
 
   // ─── Recent projects (install stories & local showcases) ───
   'bedroom-shutter-installation-in-leicester': 'projects',
+  'tracked-shutter-installation-in-loughborough': 'projects',
+  'boston-shutter-installation-in-narborough': 'projects',
+  'boston-shutter-installation-in-frisby-on-the-wreake': 'projects',
+  'bedroom-shutter-installation-in-coalville': 'projects',
+  'bedroom-shutter-installation-in-hugglescote': 'projects',
+  'hardwood-shutter-installation-in-houghton-on-the-hill': 'projects',
+  'boston-bay-shutter-installation-in-asfordby-valley': 'projects',
+  'shutter-installation-in-quorn': 'projects',
   'bay-window-shutter-installation-in-kirby-muxloe': 'projects',
   'bay-window-shutter-installation-in-whitwick': 'projects',
   'bedroom-bay-shutter-installation-in-market-harborough': 'projects',
