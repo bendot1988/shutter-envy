@@ -25,7 +25,7 @@ faqs:
   - question: "Are shutter quotes negotiable?"
     answer: "Most reputable UK shutter companies, ourselves included, quote at fair market rates rather than inflated headline prices designed to be discounted. The price you see on a written quote should already account for material, size and style — if a company opens with a high number then offers 'today-only' 30% off, treat that as a warning sign. Where there is room to flex is bundling: doing several rooms in the same visit, or pairing shutters with blinds elsewhere, can usually unlock a small saving."
 ---
-_Last reviewed: June 2026 by the Shutter Envy survey team._
+_Last reviewed: December 2026 by the Shutter Envy survey team. Mark Sanders confirmed the ranges below still match our current quotes._
 
 Plantation [shutters](/british-made-shutters/) are one of the most popular window dressings in the UK right now — and once you see them fitted, it’s easy to understand why. They look effortlessly stylish, they’re durable, and they add real value to a home. But one question almost always comes first: how much do plantation shutters actually cost?
 
@@ -39,10 +39,10 @@ If you want the short answer before the full breakdown, here are the typical UK 
 - **Faux wood (PVC) shutters** — £150–£350 per window. The most common UK choice. Handles moisture, looks like real wood once fitted.
 - **Real wood shutters** — £300–£600 per window. Premium finish, lighter panels, the widest range of stains.
 - **Aluminium shutters** — £400–£800+ per window. Specialist use — bifolds, large openings, security.
-- **Bay windows** — typically 2–3x a standard flat window, priced per panel.
+- **Bay windows** — typically 2–3x a standard flat window, priced per panel. Our [bay window shutters cost guide](/bay-window-shutters-cost-uk-2026-guide/) has the detail.
 - **Café-style shutters** — usually 30–40% less than full height on the same window.
 
-Prices include UK supply, manufacture and professional fitting. The rest of this guide explains what drives the spread and how to land in the right part of each range for your home.
+Prices include UK supply, manufacture and professional fitting. If you are weighing shutters against blinds on price, see our [blinds cost guide](/how-much-do-made-to-measure-blinds-cost-uk-2026/). The rest of this guide explains what drives the spread and how to land in the right part of each range for your home.
 
 ## What Affects the Cost of Plantation Shutters?
 
@@ -63,7 +63,7 @@ Material is the biggest single driver of plantation shutters cost in the UK. Her
 
 ### Faux Wood (PVC) Shutters: £150 – £350 per window
 
-Faux wood [shutters](/our-shutters/) are the most popular choice in UK homes, and for good reason. Made from a high-quality PVC or composite material, they offer the look of real wood at a noticeably lower price point. They’re also moisture-resistant, making them an excellent choice for kitchens and bathrooms. For a standard casement window, expect to pay somewhere between £150 and £350 fully fitted.
+Faux wood [shutters](/our-shutters/) (see [wooden vs faux wood shutters](/the-difference-between-wooden-and-faux-wood-shutters/) for the full comparison) are the most popular choice in UK homes, and for good reason. Made from a high-quality PVC or composite material, they offer the look of real wood at a noticeably lower price point. They’re also moisture-resistant, making them an excellent choice for kitchens and bathrooms. For a standard casement window, expect to pay somewhere between £150 and £350 fully fitted.
 
 ### Real Wood Shutters: £300 – £600 per window
 
