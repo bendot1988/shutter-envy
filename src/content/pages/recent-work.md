@@ -151,7 +151,7 @@ These are real Shutter Envy installations across Leicester, Loughborough, Market
 ## What These Projects Show
 
 - **Bay windows.** Splay, box and five-section bays in Lowdham, Whitwick, Kirby Muxloe, Market Harborough, Narborough and Asfordby Valley. See [bay window shutter costs](/bay-window-shutters-cost-uk-2026-guide/), [café-style shutters](/cafe-style-shutters/) and [tier-on-tier shutters](/choosing-the-perfect-style-full-height-vs-tier-on-tier-shutters/).
-- **Shaped and arched windows.** Bespoke shutters on a pointed-top bathroom window in Anstey and on an arched window and dormer in Syston. See [arched window shutters](/arched-window-shutters/).
+- **Shaped and arched windows.** Bespoke shutters on a pointed-top bathroom window in Anstey and on an arched window and dormer in Syston. See [arched window shutters](/arched-window-shutters/) and the [dormer window shutters guide](/dormer-window-shutters-uk-buyers-guide/).
 - **Bedrooms, bathrooms, kitchens and landings.** Guides for [bedrooms](/bedroom-shutters-uk-buyers-guide/), [bathrooms](/bathroom-shutters-uk-buyers-guide/), [kitchens](/kitchen-shutters-uk-buyers-guide/) and [landing windows](/landing-window-shutters-uk-buyers-guide/).
 - **Louvre sizes.** Many of the jobs above use 76mm louvres. The Coalville and Hugglescote bedrooms, the Narborough bay and the Loughborough kitchen use 63mm. Our [louvre size guide](/shutter-louvre-sizes-uk-guide/) explains 47mm to 114mm.
 - **Track, bypass and tall glass doors.** Tracked shutters on a Loughborough kitchen opening, a bypass track shutter in Mountsorrel, and full-height shutters on tall glass doors. See the [tracked shutters guide](/tracked-shutters-bifold-patio-doors-uk-buyers-guide/).

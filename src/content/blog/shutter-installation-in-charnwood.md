@@ -18,7 +18,7 @@ Off-the-shelf blinds struggle with that mix of shapes. Made-to-measure [plantati
 
 Arched and dormer windows are common in loft conversions and period stock across Charnwood villages. Curtains hide the curve; a single rectangular blind leaves awkward gaps. **Shaped shutters** are templated to the glass, so the arch stays visible and the dormer panels sit cleanly in the recess.
 
-For the commercial overview — templating, styles and costs — see our [arched window shutters](/arched-window-shutters/) hub.
+For the commercial overview — templating, styles and costs — see our [arched window shutters](/arched-window-shutters/) hub. For the dormer itself, see the [dormer window shutters guide](/dormer-window-shutters-uk-buyers-guide/).
 
 ## The Syston install
 

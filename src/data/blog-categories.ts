@@ -72,6 +72,7 @@ export const BLOG_CATEGORY_BY_SLUG: Record<string, BlogCategoryId> = {
   'bathroom-shutters-uk-buyers-guide': 'guides',
   'bedroom-shutters-uk-buyers-guide': 'guides',
   'cottage-window-shutters-uk-buyers-guide': 'guides',
+  'dormer-window-shutters-uk-buyers-guide': 'guides',
   'conservatory-shutters-uk-buyers-guide': 'guides',
   'tracked-shutters-bifold-patio-doors-uk-buyers-guide': 'guides',
   'child-safe-blinds-and-shutters-uk-guide': 'guides',

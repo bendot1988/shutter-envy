@@ -75,7 +75,7 @@ Independent upper and lower panels on taller cottage casements. Useful in bedroo
 
 ### Shaped and awkward openings
 
-Not every cottage window is a rectangle. Arches, shoulders and tapered reveals need a shaped or multi-panel approach — start with our [arched window shutters](/arched-window-shutters/) hub if the opening is curved.
+Not every cottage window is a rectangle. Arches, shoulders and tapered reveals need a shaped or multi-panel approach — start with our [arched window shutters](/arched-window-shutters/) hub if the opening is curved. A modern dormer or a window under a sloping ceiling is a different brief: see the [dormer window shutters guide](/dormer-window-shutters-uk-buyers-guide/).
 
 ## Materials for Cottage Homes
 
