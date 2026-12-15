@@ -1,0 +1,35 @@
+{
+  "facebookPostId": "100956542094963_1531002375758696",
+  "createdTime": "2026-12-14T11:37:04+0000",
+  "permalinkUrl": "https://www.facebook.com/1409150384610563/posts/1531002375758696",
+  "message": "Installation in Nailstone - Track system shutters. Pure white shutters, 63mm louvres with silent tilt.  #shutterenvy",
+  "classification": {
+    "verdict": "candidate",
+    "reasons": [
+      "install signal: \\b(finished|fitted|install(?:ed|ation)?|done (today|in|at)|new install)\\b",
+      "install signal: \\b(shutters?|blinds?|awning|plantation|tier[\\s-]?on[\\s-]?tier|full[\\s-]?height|café|cafe[\\s-]?height|cafe style|bifold|bay window|french doors?)\\b",
+      "album with 6 images"
+    ],
+    "score": 7
+  },
+  "suggested": {
+    "slug": "shutter-installation-in-leicestershire",
+    "location": null,
+    "locationTag": null,
+    "datePublished": "2026-12-14",
+    "blogPath": "src/content/blog/shutter-installation-in-leicestershire.md",
+    "publishChecklist": [
+      "blog markdown",
+      "blog-categories.ts projects map",
+      "recent-work.md gallery tile"
+    ]
+  },
+  "images": [
+    "drafts/facebook-sync/100956542094963_1531002375758696/images/01.jpg",
+    "drafts/facebook-sync/100956542094963_1531002375758696/images/02.jpg",
+    "drafts/facebook-sync/100956542094963_1531002375758696/images/03.jpg",
+    "drafts/facebook-sync/100956542094963_1531002375758696/images/04.jpg",
+    "drafts/facebook-sync/100956542094963_1531002375758696/images/05.jpg",
+    "drafts/facebook-sync/100956542094963_1531002375758696/images/06.jpg"
+  ]
+}
