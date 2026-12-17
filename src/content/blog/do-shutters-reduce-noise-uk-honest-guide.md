@@ -3,7 +3,7 @@ title: "Do Shutters Reduce Noise? Honest UK Guide for 2026"
 description: "Do plantation shutters actually reduce road noise? Honest 2026 guide on what shutters can and can't do for traffic, neighbours and sleep — by style, material and room."
 h1: "Do Shutters Reduce Noise? What UK Homeowners Can Actually Expect"
 pubDate: 2026-06-24
-updatedDate: 2026-06-24
+updatedDate: 2026-12-17
 heroImage: "/images/blog/noise-reducing-shutters-bedroom-hero.jpeg"
 heroImageAlt: "Real Shutter Envy install — grey full-height plantation shutters on a bedroom bay window in Leicester, louvres closed for privacy and room-darkening."
 excerpt: "Plantation shutters can noticeably soften road noise, barking dogs and late-night footfall — but they are not soundproofing. Honest guide to what shutters actually do for noise, which styles work best, and when you need a layered solution."
@@ -25,7 +25,7 @@ faqs:
     answer: "If your windows are single-glazed or visibly draughty, glazing is the bigger win for both noise and heat. If you already have decent double glazing but the room still feels loud, shutters are a sensible next step — especially on street-facing bays and front bedrooms in period terraces. Many Leicestershire homeowners do both over time: shutters first because they also solve privacy and light control, then glazing when budget allows."
 ---
 
-_Last reviewed: June 2026 by the Shutter Envy survey team._
+_Last reviewed: December 2026 by the Shutter Envy survey team._
 
 If you live on a busy road in [Leicester](/locations/shutters-in-leicester/), near the A6 in [Loughborough](/locations/shutters-in-loughborough/), or in a Victorian terrace where the front bay faces the pavement, you've probably asked whether [plantation shutters](/our-shutters/) can quiet the room down. The short answer: **yes, noticeably — but no, not completely.**
 
