@@ -1,0 +1,30 @@
+{
+  "facebookPostId": "100956542094963_1533510512174549",
+  "createdTime": "2026-12-16T18:41:02+0000",
+  "permalinkUrl": "https://www.facebook.com/1409150384610563/posts/1533510512174549",
+  "message": "Installed by Lewis in Mountsorrel -  Pure white, 76mm slat, silent tilt.",
+  "classification": {
+    "verdict": "candidate",
+    "reasons": [
+      "install signal: \\b(finished|fitted|install(?:ed|ation)?|done (today|in|at)|new install)\\b",
+      "town signal",
+      "single photo"
+    ],
+    "score": 5
+  },
+  "suggested": {
+    "slug": "shutter-installation-in-mountsorrel",
+    "location": "Mountsorrel",
+    "locationTag": "mountsorrel",
+    "datePublished": "2026-12-16",
+    "blogPath": "src/content/blog/shutter-installation-in-mountsorrel.md",
+    "publishChecklist": [
+      "blog markdown",
+      "blog-categories.ts projects map",
+      "recent-work.md gallery tile"
+    ]
+  },
+  "images": [
+    "drafts/facebook-sync/100956542094963_1533510512174549/images/01.jpg"
+  ]
+}
