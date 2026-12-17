@@ -44,12 +44,30 @@ const towns = locationEntries
 const heroImage = '/images/awnings/puma.png';
 
 const features = [
-  { heading: 'Custom sizes and fabrics for a perfect fit',     body: '' },
-  { heading: 'Motorised options for effortless operation',     body: '' },
-  { heading: 'Sun and wind sensors for automatic adjustment',  body: '' },
-  { heading: 'UV protection for you and your furniture',       body: '' },
-  { heading: 'Energy efficiency through temperature regulation', body: '' },
-  { heading: 'Expert installation with 5-star service',        body: '' },
+  {
+    heading: 'Custom sizes and fabrics for a perfect fit',
+    body: 'Each awning is made to the width and projection of that opening. Fabric and colour are chosen from samples at the home visit. A compact patio and a wide run of bifold doors need different sizes, so the model follows the opening.',
+  },
+  {
+    heading: 'Motorised options for effortless operation',
+    body: 'Bobcat and Puma can be a manual gearbox or an RTS Somfy motor. Tiger is motorised. A motor extends and retracts the awning from a remote, and voice control is an option.',
+  },
+  {
+    heading: 'Sun and wind sensors for automatic adjustment',
+    body: 'Sun and wind sensors are optional. They are specified with the motor when you want the awning to adjust on its own. That choice is made at the survey, and they are not fitted to every awning.',
+  },
+  {
+    heading: 'UV protection for you and your furniture',
+    body: 'The fabric shades the seating and the glass behind it. The Mountsorrel awning uses striped acrylic with UV protection for the people and furniture underneath.',
+  },
+  {
+    heading: 'Energy efficiency through temperature regulation',
+    body: 'Shade on south- and west-facing glass cuts the sun coming into the room. On the Mountsorrel job that glass is the kitchen and conservatory doors. Retract the awning when you want the sun back.',
+  },
+  {
+    heading: 'Expert installation with 5-star service',
+    body: 'Mark measures the wall, the projection and where the shade falls, then quotes on the day. Fixing is face-fix or top-fix, by our own team. Our Google rating is 5.0 from 53 reviews.',
+  },
 ];
 
 const intro = {
@@ -160,11 +178,29 @@ const processSteps = [
   {/* ─── FEATURE CHECKLIST ──────────────────────────────── */}
   <FeatureChecklist
     heading="Engineered for British Weather"
-    body="Every awning we fit is bespoke to the opening, the wall and the way you use the space. Here's what's standard."
+    body="Every awning we fit is made to the opening, the wall and the way you use the space. Size, fabric, motor and any sensors are agreed on the survey."
     items={features}
     cta={{ label: 'Arrange a Home Visit', href: '/contact/' }}
     backgroundImage={heroImage}
   />
+
+  {/* ─── PROOF — published Mountsorrel install ──────────── */}
+  <section class="awn-proof" data-reveal>
+    <div class="awn-proof__inner container">
+      <div class="awn-proof__copy">
+        <h2>A fitted awning in Mountsorrel</h2>
+        <p>A retractable cassette over French doors, with striped acrylic fabric, white hardware and a motor. Our own team fitted it. The patio sits outside the kitchen and conservatory.</p>
+        <p><a href="/awning-installation-in-mountsorrel/">Read the Mountsorrel write-up</a>. More finished work is on <a href="/recent-work/">Recent Work</a>, and the Google reviews are on <a href="/reviews/">the reviews page</a>.</p>
+      </div>
+      <img
+        src="/wp-content/uploads/2026/07/awning-installation-mountsorrel-shutter-envy.png"
+        alt="Striped retractable patio awning installed over French doors at a red-brick home in Mountsorrel, Leicestershire"
+        width="1024"
+        height="768"
+        loading="lazy"
+      />
+    </div>
+  </section>
 
   {/* ─── AWNING MODELS — alternating long-form rows ─────── */}
   <section class="awn-models" data-reveal>
@@ -379,6 +415,46 @@ const processSteps = [
     line-height: 1.6;
     margin: 0 auto 1rem;
     max-width: 40rem;
+  }
+
+  /* ─── PROOF ──────────────────────────────────────────── */
+  .awn-proof { padding: 1rem 0 2rem; background: #fff; }
+  .awn-proof__inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    align-items: center;
+    padding: 0 1.25rem;
+    max-width: 72rem;
+  }
+  @media (min-width: 800px) {
+    .awn-proof__inner { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+  }
+  .awn-proof h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -0.027em;
+    margin: 0 0 1rem;
+  }
+  .awn-proof p {
+    color: var(--color-ink-soft);
+    font-size: var(--text-body-16-400);
+    line-height: 1.7;
+    margin: 0 0 1rem;
+  }
+  .awn-proof a {
+    color: var(--color-gold-600);
+    font-weight: 600;
+    text-underline-offset: 3px;
+  }
+  .awn-proof img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    display: block;
   }
 
   /* ─── MODELS ─────────────────────────────────────────── */

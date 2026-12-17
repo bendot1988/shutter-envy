@@ -19,12 +19,31 @@ Shutter Envy supplies and fits made-to-measure awnings for homes across Leiceste
 - Puma
 - Tiger
 
-### Custom Sizes and Fabrics for a Perfect Fit
-### Motorised Options for Effortless Operation
-### Sun and Wind Sensors for Automatic Adjustment
-### UV Protection for You and Your Furniture
-### Energy Efficiency through Temperature Regulation
-### Expert Installation with 5-Star Service
+### Custom sizes and fabrics for a perfect fit
+
+Each awning is made to the width and projection of that opening. Fabric and colour are chosen from samples at the home visit. A compact patio and a wide run of bifold doors need different sizes, so the model follows the opening.
+
+### Motorised options for effortless operation
+
+Bobcat and Puma can be a manual gearbox or an RTS Somfy motor. Tiger is motorised. A motor extends and retracts the awning from a remote, and voice control is an option.
+
+### Sun and wind sensors for automatic adjustment
+
+Sun and wind sensors are optional. They are specified with the motor when you want the awning to adjust on its own. That choice is made at the survey, and they are not fitted to every awning.
+
+### UV protection for you and your furniture
+
+The fabric shades the seating and the glass behind it. The Mountsorrel awning uses striped acrylic with UV protection for the people and furniture underneath.
+
+### Energy efficiency through temperature regulation
+
+Shade on south- and west-facing glass cuts the sun coming into the room. On the Mountsorrel job that glass is the kitchen and conservatory doors. Retract the awning when you want the sun back.
+
+### Expert installation with 5-star service
+
+Mark measures the wall, the projection and where the shade falls, then quotes on the day. Fixing is face-fix or top-fix, by our own team. Our Google rating is 5.0 from 53 reviews.
+
+A retractable cassette over French doors in Mountsorrel shows the finished job: striped acrylic, white hardware and a motor, fitted by our own team. [Read the Mountsorrel write-up](/awning-installation-in-mountsorrel/). More finished work is on [Recent Work](/recent-work/), and the Google reviews are on [the reviews page](/reviews/).
 
 ## Bobcat
 
