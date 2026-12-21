@@ -114,7 +114,7 @@ For a small, easily reached spare-room window, manual operation is usually bette
 
 ### Living room
 
-A wood-effect Venetian or duo roller gives precise privacy control without the cost of shutters. Honeycomb blinds work well where insulation matters. For a front bay, compare the result with [café-style shutters](/cafe-style-shutters/) before deciding.
+A wood-effect Venetian or duo roller gives precise privacy control without the cost of shutters. Honeycomb blinds work well where insulation matters. For a front bay, read the [bay window blinds guide](/bay-window-blinds-uk-buyers-guide/) and compare the result with [café-style shutters](/cafe-style-shutters/) before deciding.
 
 ### Bedroom
 

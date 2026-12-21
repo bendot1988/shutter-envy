@@ -67,7 +67,7 @@ Lower shutters only; the top glass stays clear. Good when you want a permanent v
 
 ### Full-height
 
-Panels from sill to head. Better on rear living rooms, overlooked side returns, or open-plan spaces where the TV wall needs glare control across the whole pane. If the window is a bay, full-height and tier-on-tier are both common — cost and panel count are covered in our [bay window shutters cost guide](/bay-window-shutters-cost-uk-2026-guide/).
+Panels from sill to head. Better on rear living rooms, overlooked side returns, or open-plan spaces where the TV wall needs glare control across the whole pane. If the window is a bay, full-height and tier-on-tier are both common — cost and panel count are covered in our [bay window shutters cost guide](/bay-window-shutters-cost-uk-2026-guide/). If you are pricing blinds for the same bay, see the [bay window blinds guide](/bay-window-blinds-uk-buyers-guide/).
 
 ## Materials for a Dry Living Room
 

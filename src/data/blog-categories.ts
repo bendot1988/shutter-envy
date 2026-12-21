@@ -35,6 +35,7 @@ export const BLOG_CATEGORY_BY_SLUG: Record<string, BlogCategoryId> = {
   'duo-roller-blinds-uk-buyers-guide': 'blinds',
   'vertical-blinds-uk-buyers-guide': 'blinds',
   'roller-blinds-uk-buyers-guide': 'blinds',
+  'bay-window-blinds-uk-buyers-guide': 'blinds',
   'venetian-blinds-uk-buyers-guide': 'blinds',
   'motorised-blinds-a-smarter-way-to-control-your-home': 'blinds',
   'the-benefits-of-motorised-blinds-convenience-style-and-smart-home-integration': 'blinds',
