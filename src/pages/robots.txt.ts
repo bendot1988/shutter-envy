@@ -14,14 +14,38 @@ export const GET: APIRoute = ({ site }) => {
   const noindex = import.meta.env.PUBLIC_NOINDEX === 'true';
   const origin = (site ?? new URL('https://shutter-envy.co.uk')).toString().replace(/\/$/, '');
 
+  // Named AI crawlers follow only their own group (RFC 9309), so the
+  // site-wide rules are repeated and /brand/ is added. Googlebot stays on
+  // User-agent: * and must still be able to crawl /brand/ to see noindex.
+  const siteRules = [
+    'Disallow: /wp-admin/',
+    'Allow: /wp-admin/admin-ajax.php',
+    'Disallow: /wp-content/uploads/wpo/wpo-plugins-tables-list.json',
+  ];
+  const aiCrawlers = [
+    'GPTBot',
+    'OAI-SearchBot',
+    'ChatGPT-User',
+    'ClaudeBot',
+    'Claude-SearchBot',
+    'Claude-User',
+    'PerplexityBot',
+    'Perplexity-User',
+    'Google-Extended',
+  ];
+
   const body = noindex
     ? `User-agent: *\nDisallow: /\n`
     : [
         'User-agent: *',
-        'Disallow: /wp-admin/',
-        'Allow: /wp-admin/admin-ajax.php',
-        'Disallow: /wp-content/uploads/wpo/wpo-plugins-tables-list.json',
+        ...siteRules,
         '',
+        ...aiCrawlers.flatMap((agent) => [
+          `User-agent: ${agent}`,
+          ...siteRules,
+          'Disallow: /brand/',
+          '',
+        ]),
         `Sitemap: ${origin}/sitemap-index.xml`,
         '',
       ].join('\n');

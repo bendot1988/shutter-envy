@@ -21,3 +21,9 @@
 
 /SEO-ROADMAP.md
   X-Robots-Tag: noindex, nofollow, noarchive
+
+/brand
+  X-Robots-Tag: noindex, nofollow
+
+/brand/
+  X-Robots-Tag: noindex, nofollow
