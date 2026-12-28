@@ -97,6 +97,9 @@ export const BLOG_CATEGORY_BY_SLUG: Record<string, BlogCategoryId> = {
 
   // ─── Recent projects (install stories & local showcases) ───
   'bedroom-shutter-installation-in-leicester': 'projects',
+  'front-door-shutter-installation-in-nailstone': 'projects',
+  'bedroom-shutter-installation-in-mountsorrel': 'projects',
+  'tracked-shutter-installation-in-nailstone': 'projects',
   'tracked-shutter-installation-in-loughborough': 'projects',
   'boston-shutter-installation-in-narborough': 'projects',
   'boston-shutter-installation-in-frisby-on-the-wreake': 'projects',

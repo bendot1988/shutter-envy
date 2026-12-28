@@ -3,7 +3,7 @@
 > **Internal only.** This file lives at `docs/SEO-ROADMAP.md` in the private repo. Never put it, or any audit, report or export, in `public/`: everything there is published on the live site. It was publicly readable at `/SEO-ROADMAP.md` until 15 October 2026; that URL now returns 410.
 
 - **Owner:** _TBD (Ben / Mark / Laura — set on first PR)_
-- **Last updated:** 2026-12-17 (noise guide marked reviewed December; weekly readout). Previously 2026-12-14 (GEO audit off-site and entity actions).
+- **Last updated:** 2026-12-28 (weekly review, UK trend and Leicester query-to-page check).
 - **90-day window (Q2):** 2026-05-28 → 2026-08-26 — **closed via A12**
 - **Current window (Q3 / Days 90–180):** 2026-08-27 → 2026-11-25 — see §6.4 Phase 4
 - **Canonical site:** https://shutter-envy.co.uk/
@@ -302,7 +302,7 @@ Update `status` / `owner` / `done` / `note` on the same PR that closes the item.
 From the first Share of Model report (9 Dec 2026, 15 questions, three engines, 45 answers). Items follow the standing rules: nothing here rewrites a held title, meta or H1, and anything touching the Leicester page or the blinds cost guide stays inside their Monitors (proof, FAQs and internal links only).
 
 - [ ] **AI1 — Give "made-to-measure blinds in Leicester" a page that says what it is**
-  - status: planned — first find which page earns the 10 clicks on that search (GSC page filter), so a new page does not cannibalise it
+  - status: in progress. UK query-to-page check completed 28 Dec. The homepage earned all eight previous clicks for the exact query. Try service-area copy and verified job links on `/our-blinds/` before considering a new URL.
   - owner: Claude
   - done date: —
   - note: No engine named Shutter Envy and none cited the site (D & C Blinds, Barlow Blinds and Fraser James named on all three or two of three). Yet `made to measure blinds in leicester` had 10 clicks from 344 appearances at position 12.3, and `blinds leicester` 819 appearances with none. The engines do name Shutter Envy for motorised blinds and for Melton Mowbray, so the gap is the plain "blinds in Leicester" intent. Content: blind types actually sold on `/our-blinds/` (do not invent Roman, Perfect Fit or pleated), the published £100–£300 manual and £300–£600 motorised ranges linking to the blinds cost guide, areas fitted, reviews. Also check which services the Google Business Profile lists (off-repo). Do not touch the blinds cost guide title (closing proposed 3 Dec).
@@ -327,7 +327,7 @@ From the first Share of Model report (9 Dec 2026, 15 questions, three engines, 4
   - done date: —
   - note: Weakest place question: fifth of five on ChatGPT, fourth of six on Google, second of five on Copilot. The Leicester page was shown 817 times at position 44.2 with 1 click, yet ChatGPT linked it on bay windows. Add Leicester suburbs and postcodes beyond LE1–LE7, recent Leicester jobs, reviews and a plain comparison of what Shutter Envy offers, then link from the bay, café-style and blinds pages. Rivals met most: Fraser James (21 of 45 answers), Barlow (19), Shuttercraft (13), Shutter Inc / Swithland / Apollo (8 each), Hello Shutters (7).
 - [ ] **AI6 — Find what slid in Search Console since 10 November**
-  - status: planned
+  - status: UK weekly trend and principal page losses reviewed 28 Dec. Next, check the query mix on the bay shutter cost and tracked shutter guides.
   - owner: Boby
   - done date: —
   - note: Weighted position held 10.4–11.6 every week from 8 Sep to 3 Nov, then 12.3, 13.8, 15.8 and 16.4 for the weeks from 10, 17, 24 Nov and 1 Dec; impressions per day 4,654 to 6,338; CTR 0.50% to 0.30%. Compare pages and queries week by week from a fresh export. Consistent with the cross-client pattern logged on 8 Dec (more impressions, lower positions on unchanged pages), but that is unproven. Do not thrash titles. The plantation cost guide (58 vs 142 clicks, position 13.45 vs 10.17) is the known part of it.
@@ -365,6 +365,9 @@ Source: GEO audit of 14 Dec 2026 (Shutter Envy 7/10, Share of Model 33/45; bigge
   - note: **What and where:** check the four profiles in `sameAs` in `src/lib/schema.ts` (Facebook page `Shutter.Envy.Ltd`, Instagram `shutter.envy`, the Google Maps listing and Trustpilot, as of 14 Dec) show the AI9 name, phone, address, hours and website; add any new profile created in A2 or AI4 once it is live; check whether Shutter Envy has an Apple Business Connect listing (unverified; standard for a local business, create or claim only with Mark's yes if it needs a verification step). **Access:** Facebook and Instagram admin sit with the team: ask Mark only if a profile needs a fix Dotwall cannot reach. **Evidence:** engines name the firm inconsistently and cite directories before the site (audit; AI7). **Decision:** Act, review 11 Jan 2027. **Done when:** every `sameAs` URL resolves to a profile with the AI9 details, and Apple Business Connect is recorded as present, created or declined.
 
 ## 10. Changelog
+
+- **2026-12-28: Weekly review (AI1, AI6 and Leicester Monitor).** Verified the bay window blinds guide and Mountsorrel awning fitting live. UK Web 29 Nov to 26 Dec vs 1 to 28 Nov: **416 vs 607 clicks**, **142,964 vs 145,824 impressions**, average position **17.09 vs 13.19**. The seven-day UK position moved from 12.12 in the week starting 8 Nov to 18.38 in the week starting 20 Dec. Whole-export clicks: bay shutter cost **62 vs 99**, tracked shutters **19 vs 46**, homepage **21 vs 45**, plantation cost **46 vs 63**. Blinds cost **30 vs 31**. ClearLine 1 to 28 Dec: **16** distinct website enquiries vs **22** in the prior 28 days. Five arrived in the last seven days, two labelled ChatGPT. Mark already received the bay window blinds guide and fitting-photo invitation on 21 Dec.
+  - **AI1:** UK exact `made to measure blinds in leicester` homepage **0 clicks / 221 impressions** vs **8 / 161**. `/our-blinds/` **0 / 39** vs **0 / 31**. Improve Leicester service copy and proof on `/our-blinds/` first. For `shutters leicester`, the homepage drew the one current click and the Leicester location page drew zero from six impressions. Monitor close `no_change_justified` still proposed, subject to confirmation.
 
 - **2026-12-21** — **Q3-4h done:** `/bay-window-blinds-uk-buyers-guide/` — bay window blinds buyers guide. One blind per facet. Prices stay on the published per-window bands. No URL/title/H1 change on existing pages.
 - **2026-12-17** — **HC6 done:** `/awnings/` benefit cards now have supporting sentences, and the Mountsorrel install is on the page with its existing photo. No awning price added. No title/meta/H1 change.

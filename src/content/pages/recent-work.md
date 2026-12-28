@@ -5,6 +5,15 @@ description: "Browse recent shutter, blind and awning installations completed by
 h1: "Recent Shutter, Blind and Awning Installations in Leicestershire"
 ogImage: "https://shutter-envy.co.uk/wp-content/uploads/2024/08/e0fee7_03210890ab994f92b0c0041f639aea66mv2.jpg"
 gallery:
+  - src: "/wp-content/uploads/2026/12/nailstone-front-door-shutters-closed.jpg"
+    alt: "Shutter installation in Nailstone — Pure White 63mm louvres closed around a front door"
+    href: "/front-door-shutter-installation-in-nailstone/"
+  - src: "/wp-content/uploads/2026/12/mountsorrel-bedroom-shutters.jpg"
+    alt: "Bedroom shutter installation in Mountsorrel — Pure White 76mm louvres with silent tilt under a sloping ceiling"
+    href: "/bedroom-shutter-installation-in-mountsorrel/"
+  - src: "/wp-content/uploads/2026/12/nailstone-tracked-shutters.jpg"
+    alt: "Tracked shutter installation in Nailstone — Pure White 63mm louvres with silent tilt across a wide opening"
+    href: "/tracked-shutter-installation-in-nailstone/"
   - src: "/wp-content/uploads/2026/12/loughborough-tracked-shutters-kitchen.jpg"
     alt: "Tracked shutter installation in Loughborough — Silk White 63mm louvres with mid-rails on a tall kitchen opening"
     href: "/tracked-shutter-installation-in-loughborough/"
@@ -152,9 +161,9 @@ These are real Shutter Envy installations across Leicester, Loughborough, Market
 
 - **Bay windows.** Splay, box and five-section bays in Lowdham, Whitwick, Kirby Muxloe, Market Harborough, Narborough and Asfordby Valley. See [bay window shutter costs](/bay-window-shutters-cost-uk-2026-guide/), [café-style shutters](/cafe-style-shutters/) and [tier-on-tier shutters](/choosing-the-perfect-style-full-height-vs-tier-on-tier-shutters/).
 - **Shaped and arched windows.** Bespoke shutters on a pointed-top bathroom window in Anstey and on an arched window and dormer in Syston. See [arched window shutters](/arched-window-shutters/) and the [dormer window shutters guide](/dormer-window-shutters-uk-buyers-guide/).
-- **Bedrooms, bathrooms, kitchens and landings.** Guides for [bedrooms](/bedroom-shutters-uk-buyers-guide/), [bathrooms](/bathroom-shutters-uk-buyers-guide/), [kitchens](/kitchen-shutters-uk-buyers-guide/) and [landing windows](/landing-window-shutters-uk-buyers-guide/).
-- **Louvre sizes.** Many of the jobs above use 76mm louvres. The Coalville and Hugglescote bedrooms, the Narborough bay and the Loughborough kitchen use 63mm. Our [louvre size guide](/shutter-louvre-sizes-uk-guide/) explains 47mm to 114mm.
-- **Track, bypass and tall glass doors.** Tracked shutters on a Loughborough kitchen opening, a bypass track shutter in Mountsorrel, and full-height shutters on tall glass doors. See the [tracked shutters guide](/tracked-shutters-bifold-patio-doors-uk-buyers-guide/).
+- **Bedrooms, bathrooms, kitchens and landings.** The Mountsorrel bedroom sits under a sloping ceiling. Guides for [bedrooms](/bedroom-shutters-uk-buyers-guide/), [bathrooms](/bathroom-shutters-uk-buyers-guide/), [kitchens](/kitchen-shutters-uk-buyers-guide/) and [landing windows](/landing-window-shutters-uk-buyers-guide/).
+- **Louvre sizes.** Many of the jobs above use 76mm louvres, including the Mountsorrel bedroom. The Coalville and Hugglescote bedrooms, the Narborough bay, the Loughborough kitchen and both Nailstone jobs use 63mm. Our [louvre size guide](/shutter-louvre-sizes-uk-guide/) explains 47mm to 114mm.
+- **Track, bypass and tall glass doors.** Tracked shutters on a Loughborough kitchen opening and a Nailstone opening, a bypass track shutter in Mountsorrel, and full-height shutters on tall glass doors. See the [tracked shutters guide](/tracked-shutters-bifold-patio-doors-uk-buyers-guide/).
 - **Awnings and blinds.** A retractable patio awning in Mountsorrel. See [awnings](/awnings/) and [our blinds](/our-blinds/).
 
 ## Want This in Your Home?
