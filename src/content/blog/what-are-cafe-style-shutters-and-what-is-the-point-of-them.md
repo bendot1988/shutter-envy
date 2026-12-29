@@ -72,7 +72,7 @@ Cafe style shutters are particularly well-suited for:
 
 - **Living Rooms:** They offer privacy from the street while allowing ample light for a bright and welcoming atmosphere.
 - **Kitchens:** Practical and stylish, they can withstand the demands of a busy kitchen while still letting in plenty of light for cooking and dining.
-- **Dining Rooms:** Creating a sophisticated and intimate dining experience, they balance natural light with a sense of enclosure.
+- **Dining Rooms:** Creating a sophisticated and intimate dining experience, they balance natural light with a sense of enclosure. See the [dining room shutters guide](/dining-room-shutters-uk-buyers-guide/) for café, tier-on-tier and full-height advice at table height.
 - **Ground-Floor Bedrooms:** While offering privacy, they may not be ideal for those who require complete blackout. However, they can be combined with blackout blinds for a comprehensive solution.
 - **Bathrooms:** Waterproof PVC options are perfect for bathrooms, providing privacy without sacrificing natural light.
 - **Bay Windows:** They beautifully enhance the architectural features of bay windows, offering a chic and practical solution.

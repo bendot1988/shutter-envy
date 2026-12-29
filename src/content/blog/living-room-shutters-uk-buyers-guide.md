@@ -29,7 +29,7 @@ _Last reviewed: August 2026._
 
 The living room is usually the first window guests see from the pavement — and the room you actually sit in at night with the lights on. **Living room shutters** have to do both jobs: look considered from the street, and give you privacy at sofa height without turning the room into a cave.
 
-This guide covers what we recommend on surveys across [Leicester](/locations/shutters-in-leicester/), [Loughborough](/locations/shutters-in-loughborough/) and Leicestershire: full-height vs café vs [tier-on-tier](/choosing-the-perfect-style-full-height-vs-tier-on-tier-shutters/), materials that suit a dry front room, realistic 2026 costs, and when curtains or blinds are the better answer.
+This guide covers what we recommend on surveys across [Leicester](/locations/shutters-in-leicester/), [Loughborough](/locations/shutters-in-loughborough/) and Leicestershire: full-height vs café vs [tier-on-tier](/choosing-the-perfect-style-full-height-vs-tier-on-tier-shutters/), materials that suit a dry front room, realistic 2026 costs, and when curtains or blinds are the better answer. A dining room is judged at table height rather than sofa height — see the [dining room shutters guide](/dining-room-shutters-uk-buyers-guide/).
 
 ## The Short Answer
 

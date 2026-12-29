@@ -70,6 +70,7 @@ export const BLOG_CATEGORY_BY_SLUG: Record<string, BlogCategoryId> = {
   'plantation-shutters-for-french-doors-uk-buyers-guide': 'guides',
   'kitchen-shutters-uk-buyers-guide': 'guides',
   'living-room-shutters-uk-buyers-guide': 'guides',
+  'dining-room-shutters-uk-buyers-guide': 'guides',
   'bathroom-shutters-uk-buyers-guide': 'guides',
   'bedroom-shutters-uk-buyers-guide': 'guides',
   'cottage-window-shutters-uk-buyers-guide': 'guides',

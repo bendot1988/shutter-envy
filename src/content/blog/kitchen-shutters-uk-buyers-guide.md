@@ -29,7 +29,7 @@ _Last reviewed: August 2026._
 
 Kitchens are hard on window coverings. Steam from the kettle, splash risk by the sink, grease near the hob, and a window that usually faces a garden or a neighbour’s fence. **Kitchen shutters** still work well here — provided you pick the right material and a layout that clears the tap and window handles.
 
-This guide covers what we recommend on surveys across [Leicester](/locations/shutters-in-leicester/), [Loughborough](/locations/shutters-in-loughborough/) and Leicestershire: moisture-safe materials, café vs full-height choices, realistic 2026 costs, and when blinds are the better answer.
+This guide covers what we recommend on surveys across [Leicester](/locations/shutters-in-leicester/), [Loughborough](/locations/shutters-in-loughborough/) and Leicestershire: moisture-safe materials, café vs full-height choices, realistic 2026 costs, and when blinds are the better answer. A separate dining room, or the dining end of a kitchen-diner, is covered in the [dining room shutters guide](/dining-room-shutters-uk-buyers-guide/).
 
 ## The Short Answer
 
